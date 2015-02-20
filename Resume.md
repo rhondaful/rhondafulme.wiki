@@ -32,7 +32,7 @@
 
 ***
 
-Talent
+### Talent
 * Desktop Publishing – Photoshop, InDesign
 * Project Management - GitHub
 * Web Development - Wordpress, HTML, CSS, JS, Ruby	
@@ -40,9 +40,8 @@ Talent
 * Email Marketing - Constant Contact
 * Social Media
 
-Education
+### Education
 Tarrant County College, Ft. Worth, Texas
-Associates 
-– with Honors in Business Management & Marketing 
+Associates – with Honors in Business Management & Marketing  
 Texas State University, San Marcos, Texas
 Completed 60 hours towards BS degree
