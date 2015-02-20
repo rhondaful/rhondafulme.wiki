@@ -41,7 +41,7 @@
 * Social Media
 
 ### Education
-Tarrant County College, Ft. Worth, Texas
+Tarrant County College, Ft. Worth, Texas   
 Associates – with Honors in Business Management & Marketing  
-Texas State University, San Marcos, Texas
+Texas State University, San Marcos, Texas   
 Completed 60 hours towards BS degree
